@@ -1,0 +1,2 @@
+RAA123A,Sedan,2020,John Doe,john@gmail.com,+250788123456
+RAB456B,SUV,2021,Ali Ahmed,ali@gmail.com,+250789123456
